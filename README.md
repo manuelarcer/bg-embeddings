@@ -1,5 +1,10 @@
 # bg-embeddings
 
+> **Note (2026-11-26): this repository was made private. Check whether bg-recommender is broken.**
+> The app loads embeddings from `cdn.jsdelivr.net/gh/manuelarcer/bg-embeddings@main/...`, and jsDelivr
+> serves only public repositories. On 2026-11-26 that URL returned HTTP 404, so the description-similarity
+> feature no longer works. To fix it, make this repository public again or move the files to a host the app can reach.
+
   Pre-computed semantic embeddings of BoardGameGeek `Description` text, packed
   as a single float32 blob plus an ObjectID index. Powers the description-
   similarity ("More like this" → *Blend* / *Description* modes) feature in
